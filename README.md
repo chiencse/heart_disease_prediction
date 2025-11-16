@@ -1,5 +1,5 @@
 # Heart Disease EDA & Prediction Using Classification Algorithms
-
+### Ho Chi Minh University Of Technology - Data Mining
 This project performs Exploratory Data Analysis (EDA) and multiple machine learning classification models to predict the likelihood of heart disease using the UCI Heart Disease dataset.
 It includes data preprocessing, univariate and multivariate analysis, model training, evaluation, and comparison across algorithms.
 
